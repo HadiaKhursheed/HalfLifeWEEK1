@@ -39,6 +39,7 @@ Layout of the PCB was based on this schematic diagram which contains TM1637 IC, 
 2. GRID pins will be used for each digit in a display. IC has 6 grid pins. I am making a 4 digit 7 segment display. So, I will only use 4 grid pins.
 3. SEGMENT pins will be used for each segment in a display. IC has 8 segment pins. I am making a 4 digit 7 segment display. So, I will use all pins because 7 pins for 7 segments & 1 for colon leds.
 
+# {PREVIOUSLY THIS PROJECT WAS IN EASYEDA STD NOW I EXPORTED IT TO EASYEDA PRO AND UPDATED THE FILES}
 
 # BOM
 
